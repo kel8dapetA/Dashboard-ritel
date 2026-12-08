@@ -89,7 +89,7 @@ st.markdown(
     .kpi {{ border-radius: 16px; padding: 14px 18px; height: 100%;
             box-shadow: 0 2px 8px rgba(58, 52, 91, 0.06); }}
     .kpi-label {{ font-family: 'Inter'; font-weight: 500; font-size: 14px; color: {WARNA["utama"]}; }}
-    .kpi-angka {{ font-family: 'Poppins'; font-weight: 700; font-size: 30px; color: {WARNA["utama"]}; line-height: 1.25; }}
+    .kpi-angka {{ font-family: 'Poppins'; font-weight: 700; font-size: 26px; color: {WARNA["utama"]}; line-height: 1.25; white-space: nowrap; }}
     .kpi-catatan {{ font-family: 'Inter'; font-size: 12.5px; color: {WARNA["teks_redup"]}; }}
 
     /* --- kotak pesan utama dan kotak aksi --- */
@@ -100,7 +100,7 @@ st.markdown(
     .kotak-aksi {{ background: {WARNA["pink"]}; border-radius: 16px; padding: 16px 22px; margin-top: 8px; }}
     .kotak-aksi h4 {{ font-family: 'Poppins'; font-weight: 600; margin: 0 0 6px 0; color: {WARNA["utama"]}; }}
     .kotak-aksi li {{ font-size: 15px; color: {WARNA["utama"]}; }}
-    .angka-besar {{ font-family: 'Poppins'; font-weight: 700; font-size: 34px; color: {WARNA["sorot"]}; line-height: 1.2; }}
+    .angka-besar {{ font-family: 'Poppins'; font-weight: 700; font-size: 26px; color: {WARNA["sorot"]}; line-height: 1.2; white-space: nowrap; }}
 
     /* --- sidebar ungu gelap dengan teks putih --- */
     section[data-testid="stSidebar"] {{ background-color: {WARNA["utama"]}; }}
@@ -117,7 +117,7 @@ st.markdown(
     section[data-testid="stSidebar"] hr {{ border-color: rgba(255,255,255,0.25); }}
 
     /* --- sedikit rapikan jarak atas --- */
-    .block-container {{ padding-top: 2rem; }}
+    .block-container {{ padding-top: 4rem; }}
     </style>
     """,
     unsafe_allow_html=True,
